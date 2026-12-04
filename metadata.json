@@ -1,0 +1,6 @@
+{
+  "name": "Amul Kool — The Liquid Experience",
+  "description": "An unofficial luxury cinematic beverage concept for Amul Kool featuring liquid storytelling, interactive 3D bottle studio, flavour universe, Gemini campaign studio, and Google Chat workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
